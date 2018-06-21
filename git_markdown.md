@@ -1,26 +1,45 @@
-Ordinary Markdown
+# Ordinary Markdown
+
+## - Header Tags
 
 # H1 Tag
 ## H2 Tag
 ###### H6 Tag
 
-Bold: **bold** also __bold__
-Italic: *italic* also _italic_
-Hyperlink:
-[Hyperlink](https://www.google.com.br)
+# Horizontal rules
+
+Three or more...
+
+---
+Hyphens
+***
+Asteriks
+___
+Underscores
+
+## - Text Formating
+
+##### - Bold
+**bold** also __bold__  
+
+##### - Italic
+*italic* also _italic_  
+
+###### - Hyperlink
+[Hyperlink](https://www.google.com.br)  
 https://www.google.com - automatic!
 
-Blockquotes:
-I said:
-> Let it be!
+##### - Blockquotes
+I said:  
+> Let it be!  
 > Cause that's me.
 
-Inline code:
-I think you should use an
-'<addr>' element here instead.
+##### - Inline code
+I think you should use an  
+'<addr>' element here instead.  
 'this = works'?
 
-Lists:
+##### - Lists:
 
 * Unordered
 * Two
@@ -40,15 +59,16 @@ Lists:
     4. Three .1
     5. Three .2
 
-Images:
+##### - Images:
 
-![Github Logo](/images/logo.png)
+![Github Logo](/images/logo.png)  
 Format: ![Alt Text](url)
 
-Github Markdown
+# Github Markdown
 
-Ignore markdown by placing a \ before the markdown symbol: \*\*Not Bold\*\*.
-Syntax:
+Ignore markdown by placing a \ before the markdown symbol: \*\*Not Bold\*\*.  
+
+## - Syntax:
 '''python
 def test(param)
     # Identation need to be four spaces
