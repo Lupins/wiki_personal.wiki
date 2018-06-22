@@ -1,70 +1,85 @@
 # Ordinary Markdown
 
+---
+
 ## - Header Tags
 
-# H1 Tag
-## H2 Tag
-###### H6 Tag
+Use # as H1 tag:
 
-# Horizontal rules
-
-Three or more...
+> # H1 Tag
+> ## H2 Tag
+> ###### H6 Tag
 
 ---
-Hyphens
-***
-Asteriks
-___
-Underscores
+
+## - Horizontal Rules
+
+Use three or more of these to create a rule:
+
+> Hyphens \---
+> Asterisks \***
+> Underscores \___
+
+---
 
 ## - Text Formating
 
-##### - Bold
-**bold** also __bold__  
+* Bold
+> \**bold\** also \__bold\__  
+> **This** is important
 
-##### - Italic
-*italic* also _italic_  
+* Italic
+> \*italic\* also \_italic_  
+> *This* also is important
 
-###### - Hyperlink
-[Hyperlink](https://www.google.com.br)  
-https://www.google.com - automatic!
+---
 
-##### - Blockquotes
-I said:  
-> Let it be!  
-> Cause that's me.
+## Hyperlink
+> \[Hyperlink\](https://www.google.com.br)  
+> [Hyperlink](https://www.google.com.br)  
+> It should also be automatic: https://www.google.com
 
-##### - Inline code
-I think you should use an  
-'<addr>' element here instead.  
-'this = works'?
+---
 
-##### - Lists:
+## Blockquotes
+> \> This will be quoted
 
-* Unordered
-* Two
-* Three
-    * Three .1
-    * Three .2
+---
 
-- Unordered
-- Two
-- Three
-    - Three .1
-    - Three .2
+## Inline code
+> I think you should use an  
+> '<addr>' element here instead.  
 
-1. Ordered
-2. Two
-3. Three
-    4. Three .1
-    5. Three .2
+---
 
-##### - Images:
+## Lists:
 
-![Github Logo](/images/logo.png)  
-Format: ![Alt Text](url)
+> Use \* or \- for unsorted lists
+
+> * Unordered
+> * One
+> * Two
+>   * Two.One
+>       * Two.One.One
+
+> Use \X. for orderef lists, change X with the numeration
+
+> 1. Ordered
+> 2. One
+> 3. Two
+>    3. Two_One
+>       3. Two_One_One
+
+---
+
+## Images:
+
+\![Github Logo](/images/logo.png)  
+![Google Logo](https://i.imgur.com/jCxpBrW.jpg)
 
 # Github Markdown
+
+---
 
 Ignore markdown by placing a \ before the markdown symbol: \*\*Not Bold\*\*.  
 
