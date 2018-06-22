@@ -2,7 +2,7 @@
 
 ---
 
-## - Header Tags
+## - Header Tags:
 
 Use # as H1 tag:
 
@@ -12,43 +12,47 @@ Use # as H1 tag:
 
 ---
 
-## - Horizontal Rules
+## - Horizontal Rules:
 
 Use three or more of these to create a rule:
 
-> Hyphens \---
-> Asterisks \***
-> Underscores \___
+> Hyphens \--- 
+> Asterisks \*** 
+> Underscores \___ 
 
 ---
 
-## - Text Formating
+## - Text Formating:
 
-* Bold
-> \**bold\** also \__bold\__  
-> **This** is important
+* Bold:
+> \**bold\** also \__bold\__ 
+> **This** is important 
 
-* Italic
+* Italic:
 > \*italic\* also \_italic_  
 > *This* also is important
 
 ---
 
-## Hyperlink
+## Hyperlink:
 > \[Hyperlink\](https://www.google.com.br)  
 > [Hyperlink](https://www.google.com.br)  
 > It should also be automatic: https://www.google.com
 
 ---
 
-## Blockquotes
+## Blockquotes:
 > \> This will be quoted
 
 ---
 
-## Inline code
+## Inline code:
 > I think you should use an  
 > '<addr>' element here instead.  
+> '<addr>' Test1
+> '<addr>' Test2
+> `<addr>` Test3
+> "<addr>" Test4
 
 ---
 
@@ -67,14 +71,14 @@ Use three or more of these to create a rule:
 > 1. Ordered
 > 2. One
 > 3. Two
->    3. Two_One
->       3. Two_One_One
+>   4. Two_One 
+>       5. Two_One_One
 
 ---
 
 ## Images:
 
-\![Github Logo](/images/logo.png)  
+!\[Github Logo](/images/logo.png)  
 ![Google Logo](https://i.imgur.com/jCxpBrW.jpg)
 
 # Github Markdown
