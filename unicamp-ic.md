@@ -1,3 +1,15 @@
+Cálculo do CR
+
+CR = sum(crédito * nota) / sum(crédito)
+
+Nota:
+    A = 4
+    B = 3
+    C = 2
+    D = 1
+    E = 0
+    S = ?
+
 sala 301 nunca tem aula
 www.students.ic.unicamp.br
 www.students.ic.unicamp.br/~login/
