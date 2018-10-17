@@ -1,4 +1,4 @@
-* Install wireless broadcom driver on Macbook Pro mid 2012:
+* (This didn't worked for me 5.0GHZ was still off) Install wireless broadcom driver on Macbook Pro mid 2012:
 
 > sudo apt-get update
 > sudo apt-get remove --purge bcmwl-kernel-source
